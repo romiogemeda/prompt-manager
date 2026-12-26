@@ -9,7 +9,7 @@ class PromptCard(ft.Container):
         self.on_edit = on_edit
         
         # Style
-        self.border = ft.border.all(1, ft.Colors.OUTLINE_VARIANT)
+        self.border = ft.Border.all(1, ft.Colors.OUTLINE_VARIANT)
         self.border_radius = 8
         self.padding = 15
         self.bgcolor = ft.Colors.SURFACE
@@ -40,7 +40,7 @@ class PromptCard(ft.Container):
                         overflow=ft.TextOverflow.ELLIPSIS
                     ),
                     expand=True,
-                    padding=ft.padding.only(left=8, right=8)
+                    padding=ft.Padding.only(left=8, right=8)
                 ),
                 # Menu button (fixed width)
                 ft.PopupMenuButton(
@@ -88,7 +88,7 @@ class PromptCard(ft.Container):
                 ft.Container(
                     content=ft.Text(f"+{remaining_count}", size=10, weight="bold", color=ft.Colors.GREY_600),
                     bgcolor=ft.Colors.GREY_100,
-                    padding=ft.padding.symmetric(horizontal=8, vertical=4),
+                    padding=ft.Padding.symmetric(horizontal=8, vertical=4),
                     border_radius=10,
                 )
             )
@@ -102,7 +102,7 @@ class PromptCard(ft.Container):
                 wrap=False  # Prevent wrapping to keep single line
             ),
             expand=True,  # Take available space
-            padding=ft.padding.only(right=10)  # Space before button
+            padding=ft.Padding.only(right=10)  # Space before button
         )
         
         # Upgraded Run Button with minimum width guarantee
@@ -132,7 +132,7 @@ class PromptCard(ft.Container):
             controls=[
                 header_row,
                 ft.Divider(height=1, thickness=1),
-                ft.Container(content=body_content, expand=True, padding=ft.padding.symmetric(vertical=5)),
+                ft.Container(content=body_content, expand=True, padding=ft.Padding.symmetric(vertical=5)),
                 footer_row
             ],
             spacing=5
@@ -157,6 +157,6 @@ class PromptCard(ft.Container):
         return ft.Container(
             content=ft.Text(tag, size=10, weight="bold", color=text_color),
             bgcolor=bg_color,
-            padding=ft.padding.symmetric(horizontal=8, vertical=4),
+            padding=ft.Padding.symmetric(horizontal=8, vertical=4),
             border_radius=10,
         )

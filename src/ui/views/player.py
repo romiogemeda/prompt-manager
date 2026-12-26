@@ -48,10 +48,10 @@ class PlayerView(ft.Column):
     def _build_header(self):
         return ft.Container(
             height=60,
-            padding=ft.padding.symmetric(horizontal=20),
+            padding=ft.Padding.symmetric(horizontal=20),
             alignment=ft.Alignment(0, 0),
             bgcolor=ft.Colors.WHITE,
-            border=ft.border.only(bottom=ft.border.BorderSide(1, ft.Colors.GREY_200)),
+            border=ft.Border.only(bottom=ft.BorderSide(1, ft.Colors.GREY_200)),
             content=ft.Row(
                 controls=[
                     # Left: Back Button + Title

@@ -80,8 +80,8 @@ class DashboardView(ft.Row):
         return ft.Container(
             width=250,
             bgcolor=ft.Colors.GREY_100,
-            border=ft.border.only(right=ft.border.BorderSide(1, ft.Colors.GREY_200)),
-            padding=ft.padding.only(left=20, right=20, bottom=20),
+            border=ft.Border.only(right=ft.BorderSide(1, ft.Colors.GREY_200)),
+            padding=ft.Padding.only(left=20, right=20, bottom=20),
             content=ft.Column(
                 spacing=0,
                 controls=[
@@ -89,7 +89,7 @@ class DashboardView(ft.Row):
                     ft.Container(
                         height=60,
                         alignment=ft.Alignment(-1, 0),  # Left-center alignment
-                        border=ft.border.only(bottom=ft.border.BorderSide(1, ft.Colors.GREY_200)),
+                        border=ft.Border.only(bottom=ft.BorderSide(1, ft.Colors.GREY_200)),
                         content=ft.Text("Prompt Manager", size=20, weight="bold", color=ft.Colors.INDIGO),
                     ),
                     
@@ -140,7 +140,7 @@ class DashboardView(ft.Row):
                 ft.Container(expand=True),  # Spacer
                 ft.Text(str(count), size=11, color=ft.Colors.GREY_500),
             ]),
-            padding=ft.padding.symmetric(horizontal=10, vertical=8),
+            padding=ft.Padding.symmetric(horizontal=10, vertical=8),
             border_radius=8,
             bgcolor=ft.Colors.BLUE_50 if is_selected else None,
             on_click=lambda _: self._apply_filter(tag_name),
@@ -169,7 +169,7 @@ class DashboardView(ft.Row):
             self.tags_column.controls.append(
                 ft.Container(
                     content=ft.Text("No tags yet", size=12, color=ft.Colors.GREY_400, italic=True),
-                    padding=ft.padding.symmetric(horizontal=10, vertical=8)
+                    padding=ft.Padding.symmetric(horizontal=10, vertical=8)
                 )
             )
 
@@ -251,9 +251,9 @@ class DashboardView(ft.Row):
                     # Header
                     ft.Container(
                         height=60,
-                        padding=ft.padding.symmetric(horizontal=20),
+                        padding=ft.Padding.symmetric(horizontal=20),
                         alignment=ft.Alignment(0, 0),
-                        border=ft.border.only(bottom=ft.border.BorderSide(1, ft.Colors.GREY_200)),
+                        border=ft.Border.only(bottom=ft.BorderSide(1, ft.Colors.GREY_200)),
                         content=ft.Row([
                             self.search_bar,
                             ft.FilledButton(

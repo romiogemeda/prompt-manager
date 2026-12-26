@@ -26,7 +26,7 @@ class EditorView(ft.Column):
             focused_border_color=ft.Colors.INDIGO,
             autofocus=True,
             bgcolor=ft.Colors.TRANSPARENT,
-            content_padding=ft.padding.symmetric(vertical=12, horizontal=0)
+            content_padding=ft.Padding.symmetric(vertical=12, horizontal=0)
         )
         
         # Tags Field (Subtle, Secondary)
@@ -39,7 +39,7 @@ class EditorView(ft.Column):
             border_color=ft.Colors.GREY_300,
             focused_border_color=ft.Colors.INDIGO,
             bgcolor=ft.Colors.WHITE,
-            content_padding=ft.padding.symmetric(vertical=12, horizontal=16)
+            content_padding=ft.Padding.symmetric(vertical=12, horizontal=16)
         )
         
         # Prompt Body (The Writer's Canvas - Expanding, Monospace)
@@ -52,7 +52,7 @@ class EditorView(ft.Column):
             text_style=ft.TextStyle(font_family="Roboto Mono"),
             border=ft.InputBorder.NONE,
             bgcolor=ft.Colors.TRANSPARENT,
-            content_padding=ft.padding.all(0)
+            content_padding=ft.Padding.all(0)
         )
 
         # Pre-fill if editing
@@ -75,10 +75,10 @@ class EditorView(ft.Column):
         """Unified header bar matching the Runner page style."""
         return ft.Container(
             height=60,
-            padding=ft.padding.symmetric(horizontal=20),
+            padding=ft.Padding.symmetric(horizontal=20),
             alignment=ft.Alignment(0, 0),
             bgcolor=ft.Colors.WHITE,
-            border=ft.border.only(bottom=ft.border.BorderSide(1, ft.Colors.GREY_200)),
+            border=ft.Border.only(bottom=ft.BorderSide(1, ft.Colors.GREY_200)),
             content=ft.Row(
                 controls=[
                     # Left: Back + Title
@@ -153,7 +153,7 @@ class EditorView(ft.Column):
             width=900,
             bgcolor=ft.Colors.WHITE,
             border_radius=12,
-            padding=ft.padding.all(40),
+            padding=ft.Padding.all(40),
             shadow=ft.BoxShadow(
                 spread_radius=0,
                 blur_radius=20,
@@ -167,7 +167,7 @@ class EditorView(ft.Column):
         return ft.Container(
             expand=True,
             bgcolor=ft.Colors.GREY_50,
-            padding=ft.padding.symmetric(vertical=30, horizontal=40),
+            padding=ft.Padding.symmetric(vertical=30, horizontal=40),
             alignment=ft.Alignment(0, -1),  # top_center
             content=paper_container
         )
